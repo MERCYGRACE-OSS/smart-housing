@@ -1,0 +1,6 @@
+{
+  "name": "TaitaStay — TTU Student Housing",
+  "description": "Affordable off-campus student rental discovery, interactive campus proximity map, landlord portal, and automated viewing scheduler for Taita Taveta University.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
